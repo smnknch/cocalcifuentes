@@ -23,6 +23,7 @@ body {
 
 .page-content {
   min-width: 0;
+  background: #f0f0f0;
 }
 
 /* On small screens, turn the side panel into a fixed top bar. */
