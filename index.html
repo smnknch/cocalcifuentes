@@ -1,18 +1,45 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Coçal e Cifuentes Editorial</title>
+    <!--- <link rel="shortcut icon" type="image/png" href="logo.png"/> --->
+</head>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My page</title>
-  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <div class="page-layout">
-    <div class="side-panel">Site menu</div>
-    <div class="page-content">
-      <h1>Page title</h1>
+    <aside class="side-panel">
+      <div class="side-panel-image">
+        <picture>
+          <source
+            media="(max-width: 1100px)"
+            srcset="assets/images/website-header.png"
+          >
+          <img
+            src="assets/images/website-verso.png"
+            alt="Cocal Cifuentes"
+          >
+        </picture>
+      </div>
+
+      <nav class="button-links" aria-label="Main navigation">
+        <a class="button-link" href="about.html">About</a>
+        <a class="button-link" href="contact.html">Titles</a>
+      </nav>
+    </aside>
+
+    <main class="page-content">
       <p>Your page content goes here.</p>
-    </div>
-  </div>
-</body>
+    </main>
+  </div></body>
 </html>
